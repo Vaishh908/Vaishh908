@@ -1,16 +1,20 @@
-## Hi there 👋
+## 🚀 Tech Stack
 
-<!--
-**Vaishh908/Vaishh908** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- ☁️ AWS (EC2, S3, Lambda,VPC, IAM)
+- 🐧 Linux
+- 🌐 HTML, CSS
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![AWS](https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge&logo=amazonaws)
+![Linux](https://img.shields.io/badge/Linux-OS-black?style=for-the-badge&logo=linux)
+![Python](https://img.shields.io/badge/Python-Language-blue?style=for-the-badge&logo=python)
+![DevOps](https://img.shields.io/badge/DevOps-Automation-purple?style=for-the-badge)
+![CI/CD](https://img.shields.io/badge/CI/CD-Pipeline-green?style=for-the-badge)
+
+## 🚀 Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,linux,python,git,github,docker" />
+</p>
+
